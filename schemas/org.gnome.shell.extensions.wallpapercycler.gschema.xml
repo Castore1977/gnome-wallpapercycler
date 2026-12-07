@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.wallpapercycler" path="/org/gnome/shell/extensions/wallpapercycler/">
+    <key name="folder-path" type="s">
+      <default>''</default>
+      <summary>Wallpaper folder path</summary>
+      <description>Absolute path to the folder containing wallpapers.</description>
+    </key>
+    <key name="interval-value" type="i">
+      <default>15</default>
+      <range min="1" max="1440"/>
+      <summary>Cycle interval value</summary>
+      <description>Numeric interval between wallpaper changes.</description>
+    </key>
+    <key name="interval-unit" type="s">
+      <default>'minutes'</default>
+      <summary>Cycle interval unit</summary>
+      <description>Time unit for the cycle interval: seconds, minutes, or hours.</description>
+    </key>
+    <key name="transition-seconds" type="i">
+      <default>0</default>
+      <range min="0" max="10"/>
+      <summary>Transition duration in seconds</summary>
+      <description>Crossfade duration between slides. Use 0 for instant switch and lowest VRAM usage.</description>
+    </key>
+    <key name="shuffle" type="b">
+      <default>true</default>
+      <summary>Shuffle wallpaper order</summary>
+      <description>Randomize wallpaper order when generating the XML slideshow.</description>
+    </key>
+    <key name="recursive" type="b">
+      <default>false</default>
+      <summary>Include subfolders</summary>
+      <description>Scan subfolders recursively for wallpapers.</description>
+    </key>
+    <key name="optimize-cache" type="b">
+      <default>true</default>
+      <summary>Pre-scale large wallpapers into local cache</summary>
+      <description>Creates screen-sized center-cropped copies in ~/.cache to prevent Mutter lag on high-megapixel photos without modifying originals.</description>
+    </key>
+    <key name="active-xml-slot" type="s">
+      <default>'a'</default>
+      <summary>Active XML filename slot</summary>
+      <description>Alternates between 'a' and 'b' so GNOME Shell reliably reloads the slideshow when regenerated.</description>
+    </key>
+    <key name="backup-picture-uri" type="s">
+      <default>''</default>
+      <summary>Backed up light wallpaper URI</summary>
+    </key>
+    <key name="backup-picture-uri-dark" type="s">
+      <default>''</default>
+      <summary>Backed up dark wallpaper URI</summary>
+    </key>
+    <key name="backup-picture-options" type="s">
+      <default>''</default>
+      <summary>Backed up picture-options value</summary>
+    </key>
+    <key name="last-status" type="s">
+      <default>''</default>
+      <summary>Last generation summary</summary>
+    </key>
+  </schema>
+</schemalist>
