@@ -4,5 +4,6 @@
   "description": "Zero-overhead GNOME wallpaper cycler: generates a native GNOME XML slideshow (with optional anti-lag image cache) from a folder.",
   "shell-version": ["48", "49", "50", "51"],
   "settings-schema": "org.gnome.shell.extensions.wallpapercycler",
-  "version-name": "1.0"
+  "version-name": "1.0",
+  "url": "https://github.com/Castore1977/gnome-wallpapercycler"
 }
